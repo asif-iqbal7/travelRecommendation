@@ -6,7 +6,7 @@ fetch("nav.html")
     document.getElementById("nav").innerHTML = html;
 
     // include searchbar to home page
-    if (window.location.pathname.endsWith("travel_recommendation.html")) {
+    if (window.location.pathname.endsWith("index.html")) {
       document.getElementById("search-bar").innerHTML = ` <div id="container">
       <input id="searchElement" type="text" placeholder="Enter a destination or keyword" />
       <i class="fa-solid fa-magnifying-glass"></i>
