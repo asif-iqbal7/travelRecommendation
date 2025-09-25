@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10vh;
+  background-color: #303030;
+  padding: 0 0.5rem;
+}
+#nav-title h2 {
+  display: inline;
+  color: whitesmoke;
+  font-style: italic;
+  font-size: xx-large;
+}
+#nav-manue li {
+  display: inline;
+  margin: 0.7rem;
+  font-weight: bolder;
+}
+#nav-manue li a {
+  text-decoration: none;
+  color: whitesmoke;
+  font-size: large;
+}
+#search-bar {
+  min-width: 25vw;
+}
+#search-bar #container {
+  background: whitesmoke;
+  height: 7vh;
+  border-radius: 2rem;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-width: 25vw;
+}
+#search-bar button {
+  padding: 0.4rem 1rem;
+  margin-left: 0.3rem;
+  background-color: #088f8f;
+  border: none;
+  border-radius: 0.3rem;
+}
+#search-bar input {
+  width: 14vw;
+  padding: 0.4rem 0;
+  border: none;
+}
+input::placeholder {
+  color: #088f8f;
+}
+#nav-title i {
+  color: whitesmoke;
+  font-size: xx-large;
+}
+#search-bar i {
+  color: #088f8f;
+  font-size: x-large;
+}
+
+.image-container {
+  display: flex; /* Make this a flex container */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  height: 100vh; /* Make it full height of the viewport */
+  background-image: url("./pic.jpg"); /* Use this for a background */
+  background-size: cover; /* Cover the entire container */
+  color: white; /* Set text color */
+}
+
+.text-overlay #introduction-to-web {
+  /* Center text within its own div */
+  /* Add padding or other styling as needed */
+  width: 50%;
+  margin-left: 5rem;
+}
+.text-overlay #introduction-to-web h1 {
+  font-size: 5rem;
+}
+.text-overlay #introduction-to-web p {
+  font-size: 1rem;
+}
+.text-overlay #introduction-to-web h1,
+.text-overlay #introduction-to-web p,
+.text-overlay #introduction-to-web button {
+  margin-bottom: 2rem;
+}
+
+.text-overlay #introduction-to-web button {
+  font-size: 1rem;
+  padding: 0.4rem 0.8rem;
+  font-weight: bolder;
+  background-color: #088f8f;
+  color: whitesmoke;
+  border: none;
+  border-radius: 0.3rem;
+}
+
+.image-container img {
+  /* Style if you have a foreground image, not just background */
+  flex: 1 1 auto; /* Allow image to grow and shrink */
+  min-width: 0; /* Prevent horizontal overflow */
+  max-width: 100%; /* Ensure it fits the container */
+}
+#about_us {
+  width: 80%;
+  margin: auto;
+}
+#about_us h1 {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+#about_us #about_us_paragraph {
+  margin-bottom: 3rem;
+}
+#team-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+#team-info .card {
+  width: 10rem;
+  background-color: rgba(48, 48, 48, 0.5);
+  border-radius: 0.3rem;
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#team-info .card button {
+  background-color: #088f8f;
+  border: none;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0;
+  color: whitesmoke;
+}
+#team-info .card p {
+  color: #c2c2c2;
+}
+#form-container {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  background-color: rgba(48, 48, 48, 0.5);
+}
+.contact_text-overlay {
+  display: flex;
+
+  width: 80%;
+  justify-content: space-between;
+}
+#form-container label,
+#form-container input,
+#form-container textarea,
+#form-container button {
+  margin: 0.7rem;
+  height: 2rem;
+  font-size: 1.3rem;
+}
+#form-container input,
+textarea {
+  background-color: rgba(48, 48, 48, 0.5);
+  border-radius: 0.5rem;
+  padding: 0.3rem;
+}
+#form-container textarea {
+  height: 10rem;
+}
+#form-container button {
+  background-color: #088f8f;
+  border-radius: 0.4rem;
+  border: none;
+  color: whitesmoke;
+}
+#contact_us h1 {
+  font-size: 3.5rem;
+  margin-top: 9rem;
+  margin-bottom: 3rem;
+}
+#contact_us p {
+  font-size: 1.4rem;
+}
+
+/* Recommendations */
+.recommendatio-outer-container {
+  position: absolute;
+  top: 13vh;
+  right: 1vw;
+  max-width: 35vw;
+  min-width: 35vw;
+}
+
+#image {
+  color: white; /* Set text color */
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  overflow: hidden;
+}
+
+#footer {
+  padding: 1rem;
+  background-color: whitesmoke;
+  border-bottom-left-radius: 1.5rem;
+  border-bottom-right-radius: 1.5rem;
+}
+#footer h2 {
+  font-size: 2rem;
+}
+#footer p {
+  font-size: larger;
+  color: #c2c2c2;
+  padding: 0.9rem 0;
+}
+#footer button {
+  font-size: larger;
+  font-weight: bolder;
+  padding: 0.3rem 1rem;
+  border-radius: 0.3rem;
+  background-color: #088f8f;
+  border: none;
+  color: whitesmoke;
+}
+
+.recommendatio-container {
+  width: 100%;
+
+  padding-bottom: 1rem;
+}
+.recommendatio-container img {
+  width: 100%;
+}
